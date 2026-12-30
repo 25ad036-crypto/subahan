@@ -1,0 +1,71 @@
+:root{--bg:#F7F6FF;--card:#fff;--p:#4F46E5;--a:#FF7A59;--t:#1E1B4B;--m:#6B6A85;--on:#fff}
+.dark{--bg:#0F0E1A;--card:#1C1A2E;--p:#818CF8;--a:#FF9B82;--t:#F1F0FF;--m:#A5A3C2;--on:#0F0E1A}
+*{box-sizing:border-box;font-family:Inter,system-ui,sans-serif}
+body{line-height:1.5;-webkit-font-smoothing:antialiased}button{font-weight:600}h1{font-size:26px;line-height:1.25}
+body{margin:0;background:var(--bg);color:var(--t)}
+main{max-width:420px;margin:auto;padding:20px 16px 90px;min-height:100vh}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;margin:8px 0}p,small{color:var(--m)}
+.card{background:var(--card);border-radius:16px;padding:14px;margin:10px 0;box-shadow:0 4px 14px #4f46e514}
+.row{display:flex;gap:10px;align-items:center;justify-content:space-between}.row>div{flex:1}
+.hero{background:linear-gradient(120deg,#4F46E5,#7C3AED);color:#fff}
+button,input{font-size:15px;border-radius:12px;padding:12px 16px;border:1px solid #8884}
+button{background:var(--card);color:var(--t);cursor:pointer}button:disabled{opacity:.4}
+.main{background:var(--p);color:var(--on);border:0}
+.wide,input{width:100%;margin:5px 0}input{background:var(--card);color:var(--t)}
+nav{position:fixed;bottom:0;left:0;right:0;max-width:420px;margin:auto;background:var(--card);display:flex;padding:8px}
+nav button{flex:1;border:0;font-size:13px;padding:8px}nav .on,.sel{background:var(--p);color:var(--on)}
+.ring{width:220px;height:220px;border-radius:50%;margin:24px auto;display:grid;place-content:center;text-align:center;font-size:46px;background:radial-gradient(var(--bg) 64%,transparent 65%),conic-gradient(var(--p) var(--d,0%),#8883 0)}
+.chart{display:flex;align-items:flex-end;gap:8px;height:120px}.chart div{flex:1;text-align:center;font-size:11px}
+.chart i{display:block;background:var(--a);border-radius:8px}
+.center{text-align:center}.err{color:#e5484d;font-size:13px}
+#anim svg{display:block;width:100%;height:180px}
+#anim *{transform-box:fill-box;transform-origin:center}
+.paused *{animation-play-state:paused!important}
+.ring{width:150px;height:150px;font-size:32px;margin:8px auto}
+.breathe{fill:var(--p);opacity:.7;animation:breathe 12s ease-in-out infinite}
+@keyframes breathe{0%{transform:scale(.4)}33%,66%{transform:scale(1)}100%{transform:scale(.4)}}
+.line{fill:none;stroke:var(--p);stroke-width:5}.dot{fill:var(--a);animation:box 16s linear infinite}
+@keyframes box{25%{transform:translate(0,-120px)}50%{transform:translate(120px,-120px)}75%{transform:translate(120px,0)}}
+.body{fill:var(--p)}.head circle{fill:#f5c6a0}.face{fill:none;stroke:#1E1B4B;stroke-width:3}
+.head{transform-origin:50% 100%!important}
+.tilt .head{animation:tilt 8s ease-in-out infinite}
+@keyframes tilt{25%{transform:rotate(25deg)}75%{transform:rotate(-25deg)}}
+.nod .head{animation:nod 6s ease-in-out infinite}
+@keyframes nod{50%{transform:translateY(14px) scaleY(.88)}}
+.roll .body{animation:roll 4s linear infinite}
+@keyframes roll{25%{transform:translate(6px,-8px)}50%{transform:translate(0,-12px)}75%{transform:translate(-6px,-4px)}}
+.shrug .body{animation:shrug 5s ease-in-out infinite}
+@keyframes shrug{40%,60%{transform:translateY(-16px)}}
+.white{fill:#fff;stroke:var(--p);stroke-width:4}.pupil{fill:#1E1B4B}
+.far .pupil{animation:far 6s ease-in-out infinite}
+@keyframes far{30%,70%{transform:translate(12px,-6px) scale(.7)}}
+.blink{animation:blink 5s infinite}@keyframes blink{45%,55%{transform:none}50%{transform:scaleY(.1)}}
+.shut{transform:scaleY(.1)}
+.moon{fill:var(--p);animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-10px)}}
+.star{fill:var(--a);animation:star 3s infinite}@keyframes star{50%{opacity:.2}}
+#anim svg{height:120px}.ring{width:120px;height:120px;font-size:28px}.card h2{font-size:19px;margin:0}#step{font-size:16px;margin:4px}button.wide{padding:9px}
+.act6{animation:tilt 3s ease-in-out infinite}.act7{animation:far 6s ease-in-out infinite}
+.act8{animation:float 3s ease-in-out infinite}.act9{animation:walk 4s ease-in-out infinite}
+@keyframes walk{0%,100%{transform:translateX(-50px)}50%{transform:translateX(50px)}}
+#anim{background:linear-gradient(160deg,#4F46E51f,#FF7A5914);border-radius:20px;margin:8px 0;padding:6px}
+#anim svg{height:150px}.halo{fill:#8B5CF614}.breathe{fill:url(#g);opacity:.38}
+.skin,.head circle.skin{fill:#f2bd96}.hair{fill:#2b2350}.neck{stroke:#f2bd96;stroke-width:14}
+.limb,.torso{fill:none;stroke:var(--p);stroke-linecap:round;stroke-width:13}.torso{stroke-width:24}
+.wrist{stroke:#c98e68;stroke-width:3;stroke-linejoin:round;animation:tilt 4s ease-in-out infinite}
+.sway{animation:tilt 8s ease-in-out infinite}
+#anim .wrist,#anim .sway{transform-origin:50% 100%}
+.glass{fill:none;stroke:var(--p);stroke-width:5}.water{fill:#38bdf8;animation:sip 8s ease-in-out infinite}
+@keyframes sip{50%{transform:translateY(60px)}}
+#anim .swing{transform-origin:50% 0;animation:swing 1.2s ease-in-out infinite alternate}
+#anim .swing.back{animation-delay:-1.2s}@keyframes swing{from{transform:rotate(14deg)}to{transform:rotate(-14deg)}}
+.bob{animation:bob .6s ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(-4px)}}
+.ring{width:110px;height:110px;font-size:26px}
+.splash{min-height:calc(100vh - 110px);min-height:calc(100dvh - 110px);display:flex;flex-direction:column;text-align:center}
+.chip{align-self:flex-end;font-size:12px;color:var(--p);border:1px solid #8884;border-radius:20px;padding:4px 10px}
+.mid{margin:auto}.tile{width:120px;height:120px;margin:0 auto 20px;background:var(--card);border-radius:28px;display:grid;place-items:center;box-shadow:0 8px 30px #4f46e526}
+.dots i{display:inline-block;width:6px;height:6px;border-radius:6px;margin:3px;background:var(--a);opacity:.5}.dots i:first-child{width:24px;background:var(--p);opacity:1}
+button.link{background:none;border:0;color:var(--p);margin-top:4px}
+.avatar{width:96px;height:96px;margin:0 auto 10px;border-radius:50%;background:linear-gradient(120deg,#4F46E5,#7C3AED) center/cover;color:#fff;display:grid;place-items:center;font-size:36px}
+.upload{display:inline-block;cursor:pointer;color:var(--p);font-weight:600;padding:8px}
+#anim video{display:block;width:100%;max-height:220px;border-radius:14px}
+nav button svg{display:block;width:22px;height:22px;margin:0 auto 2px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
